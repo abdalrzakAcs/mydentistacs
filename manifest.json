@@ -1,0 +1,52 @@
+{
+  "name": "نظام إدارة عيادات الأسنان",
+  "short_name": "عيادتي",
+  "description": "نظام متكامل لإدارة عيادات الأسنان - مرضى، مواعيد، فواتير، ووصفات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/mydentistacs/",
+  "scope": "/mydentistacs/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f0f9ff",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "/mydentistacs/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/mydentistacs/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "لوحة التحكم",
+      "short_name": "الرئيسية",
+      "url": "/mydentistacs/dashboard",
+      "description": "الانتقال إلى لوحة التحكم"
+    },
+    {
+      "name": "المرضى",
+      "short_name": "المرضى",
+      "url": "/mydentistacs/dashboard/patients",
+      "description": "إدارة المرضى"
+    },
+    {
+      "name": "المواعيد",
+      "short_name": "المواعيد",
+      "url": "/mydentistacs/dashboard/appointments",
+      "description": "جدول المواعيد"
+    }
+  ],
+  "categories": [
+    "medical",
+    "health",
+    "productivity"
+  ]
+}
